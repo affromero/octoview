@@ -1,0 +1,125 @@
+{
+  "version": 1,
+  "findings": [
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "extension/render-splat.js",
+      "kind": "exports",
+      "name": "renderLcc",
+      "reason": "The browser content script and VS Code webview load this export at runtime to preview LCC data."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "package.json",
+      "kind": "devDependencies",
+      "name": "esbuild",
+      "reason": "scripts/vendor.sh invokes esbuild to regenerate tracked browser bundles."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "package.json",
+      "kind": "devDependencies",
+      "name": "fzstd",
+      "reason": "scripts/vendor.sh imports fzstd from a generated entry module for the compression bundle."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "package.json",
+      "kind": "devDependencies",
+      "name": "highlight.js",
+      "reason": "scripts/vendor.sh bundles Highlight.js from a generated entry module."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "package.json",
+      "kind": "devDependencies",
+      "name": "hyparquet",
+      "reason": "scripts/vendor.sh bundles the Parquet reader from a generated entry module."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "package.json",
+      "kind": "devDependencies",
+      "name": "lint-staged",
+      "reason": "Invoked by the local hook in .pre-commit-config.yaml."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "package.json",
+      "kind": "devDependencies",
+      "name": "marked",
+      "reason": "scripts/vendor.sh bundles the markdown parser from a generated entry module."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "package.json",
+      "kind": "devDependencies",
+      "name": "plotly.js-cartesian-dist-min",
+      "reason": "scripts/vendor.sh imports Plotly from a generated entry module for the browser bundle."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "package.json",
+      "kind": "devDependencies",
+      "name": "three",
+      "reason": "scripts/vendor.sh builds the Three.js bundle from a generated entry module."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "scripts/demo-gif.mjs",
+      "kind": "binaries",
+      "name": "ffmpeg",
+      "reason": "External executable used by the demo GIF generator."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "test/vscode-host.cjs",
+      "kind": "unlisted",
+      "name": "vscode",
+      "reason": "Provided by the VS Code extension host, which the browser test harness substitutes."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "vscode/extension.js",
+      "kind": "unlisted",
+      "name": "vscode",
+      "reason": "Provided by the VS Code extension host, which the browser test harness substitutes."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "vscode/webview.js",
+      "kind": "unresolved",
+      "name": "./render-file.js",
+      "reason": "scripts/build-vscode.mjs places this extension module next to the webview in the packaged extension."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "vscode/webview.js",
+      "kind": "unresolved",
+      "name": "./render-splat.js",
+      "reason": "scripts/build-vscode.mjs places this extension module next to the webview in the packaged extension."
+    },
+    {
+      "tool": "knip",
+      "mode": "all",
+      "file": "vscode/webview.js",
+      "kind": "unresolved",
+      "name": "./vendor/plotly.esm.js",
+      "reason": "scripts/build-vscode.mjs copies the vendored Plotly bundle into the packaged webview layout."
+    }
+  ]
+}

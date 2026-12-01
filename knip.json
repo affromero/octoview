@@ -1,0 +1,18 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "extension/{core,content,render-file}.js!",
+    "vscode/{extension,webview}.js!",
+    "scripts/*.mjs!",
+    "test/*.{mjs,cjs,js}",
+    "tests/**/*.test.js"
+  ],
+  "project": [
+    "extension/*.js",
+    "vscode/*.js",
+    "scripts/*.mjs",
+    "test/**/*.{js,mjs,cjs}",
+    "tests/**/*.js"
+  ],
+  "ignore": ["extension/vendor/**"]
+}
