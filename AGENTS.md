@@ -1,7 +1,6 @@
-# octoview — project instructions
+# octoview project instructions
 
-CLAUDE.md is the ONLY agent-instructions file in this repo — do not add
-AGENTS.md or variants; point other tools here.
+Keep all project instructions for coding agents in AGENTS.md.
 
 octoview is a Safari/Chrome/Firefox MV3 browser extension that previews ML and
 data files inline on GitHub blob pages. The content script runs on `github.com`
